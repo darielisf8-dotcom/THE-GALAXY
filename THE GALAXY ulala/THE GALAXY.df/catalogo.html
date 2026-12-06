@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo | THE GALAXY</title>
+<meta name="description" content="Velas aromáticas y aromatizantes en spray de THE GALAXY.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="encabezado"><div class="contenedor encabezado-interior">
+<a class="marca" href="index.html"><img src="img/logo-the-galaxy.png" alt="Logo de THE GALAXY" data-aviso=""><span>THE GALAXY</span></a>
+<button type="button" class="menu-boton" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+<nav class="nav-principal" id="menu-principal" aria-label="Navegación principal"><ul class="menu"><li><a href="index.html">Inicio</a></li><li><a href="catalogo.html" aria-current="page">Catálogo</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="contacto.html">Contacto</a></li><li><a href="carrito.html">Carrito <span class="contador" data-contador-carrito hidden>0</span></a></li></ul></nav>
+</div></header>
+<main>
+<section class="seccion"><div class="contenedor">
+<h1 class="titulo-pagina">Catálogo</h1>
+<p class="subtitulo" style="margin-top:0">Aromas de fresa, menta y uva en dos categorías.</p>
+<div id="catalogo-lista"><noscript><p>Activa JavaScript para ver los productos.</p></noscript></div>
+</div></section>
+</main>
+<footer class="pie"><div class="contenedor pie-grid">
+<div><h2>THE GALAXY</h2><p>Velas aromáticas y aromatizantes ambientales en spray.</p></div>
+<div><h2>Navegación</h2><ul><li><a href="index.html">Inicio</a></li><li><a href="catalogo.html">Catálogo</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="contacto.html">Contacto</a></li><li><a href="carrito.html">Carrito</a></li></ul></div>
+<div><h2>Información</h2><p>Precios en pesos dominicanos (RD$).</p><p>¿Dudas? Visita nuestra página de <a href="contacto.html">contacto</a>.</p></div>
+</div><div class="contenedor pie-fin">© THE GALAXY. Todos los derechos reservados.</div></footer>
+<script src="js/productos.js"></script>
+<script src="js/config.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/principal.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/catalogo.js"></script>
+</body>
+</html>
